@@ -14,7 +14,7 @@
 * PLAYER Radius: The radius around a given player that the AI will spawn. This value does not reflect any other values and is only applied when the player is on foot. Reference CQB Radius.
 * CIVILIAN Radius: The radius around a player to which civilians will spawn.
 * Operational Advance: Refers to when a faction (usually Blufor, but can also be opposing factions) pushes the frontline in a given direction. Is not related to generated tasks.
- ***
+
 # FACTIONS
 Blufor:
 1.	B_CAVUnitedStatesAF
@@ -22,7 +22,7 @@ United States Armed Forces
 Opfor:
 2.	O_CAVRussianAF
 Russian Armed Forces
- ***
+
 # INTRODUCTION
 When the mission loads, ALiVE does a few extremely useful things. The first thing ALiVE does for us, is it creates a file that it can continually write to. This is the same file that maintains the presence of what's referred to as profiled units. These profiled units are always present (more information below). After Alive is initialized, it will begin cycling between automatically generated tasks, which are pre-configured inside the” alive” folder in the mission directory. The first AO initializes when the mission is loaded. However, these AOs can be stopped at any time via the CSTIR tablet OR via the text commands, which will be added later. The AOs are drawn from a list that exists inside the mission directory. We can alter this list at our discretion. We can also generate new tasks, if players get bored. These tasks can be created at any time, by anyone who has a CSTIR interface, which has been tied to the Command Support Tablet.
 Automatically generated tasks can be turned on or off at any time. We do this by using the commands which will be implemented at some point soon. Until then, we will use the Command Support Tablet. By navigating the menus, you will be able to do many things, including manage combat logistical support, close air support, and many other things. Since many of these functions render certain playable parts of the mission (such as Apollo, Buffalo, or Raider) useless, we have simply prevented players from accessing this piece of equipment and have also removed those functions from this mission entirely.
@@ -32,10 +32,10 @@ https://1drv.ms/u/s!AluIO9RMWh-7j31SnrL-kbOUi5hv?e=nsm1DZ
 # TASKS IN DEPTH
 To manage the tasks, we must first open the tablet by using ace interact > CSTIR > Tasks. Once there, you will see a UI, where you will select “Auto Generate Tasks”. For “faction”, you MUST select O_CAVRussianAF or Russian Armed Forces (other factions will not work). Distance will determine how far away the objective is (for Altis we recommend medium). Military Assault/Defense and Civilian Assault/Defense refers to the type of objective you're contextually interacting with. Military refers to military airfields and bases, while civilian refers to towns and civilian airports. You must select ALL player names in the “Assign To” dialogue. After you have selected your desired mission parameters, select Auto-Generate Task. The AOs will now rotate automatically, until the island is taken over (when there is no more opfor left on the map). 
 On the old version of the map, 7th Cav Full Spectrum V4, the tasks were a crucial and integral part to finishing the mission. In fact, you could not progress without taking these "AOs". With ALiVE, the tasks simply provide a direction for players to go. The tasks are, in no way, related to the progression of the map. The map itself can be cleared of AI as players go to these areas, but the areas themselves do not contribute to the overall completion of the island. The only thing the AOs do for the players, besides providing a point for them to go to, is to take points away from the enemy commander, which will gradually weaken his hold on the island.
-***
+
 # AUTOMATIC TASK GENERATION
 As discussed earlier, tasks can be created by the ALiVE system without any player intervention. This is very similar to how previous iterations of Tac2 were designed. Keeping in tradition with previous version of the server, ALiVE has the possibility of creating and stopping the automation of tasks. Below is an outline of how to stop tasks. BE AWARE that enabling/disabling automatic task generation doesn’t affect the CURRENT task, it only affects what happens after the current task. In the event that there are no tasks, enabling automatic task generation will, as its name suggests, automatically create AOs on the fly with a plethora of different tasks.
- ***
+
 # STOPPING AUTOMATIC TASK GENERATION
 The steps for stopping automatic task generation are outlined below.
 1.	Under self-interactions  ALiVE > C2ISTAR > Tasks
@@ -48,7 +48,7 @@ https://1drv.ms/u/s!AluIO9RMWh-7j3v1aJHZU8S0v4zz
 https://1drv.ms/u/s!AluIO9RMWh-7j3v1aJHZU8S0v4zz
 
 Upon competing these steps, ALiVE will STOP task generation. It will not stop any current tasks. To do that, you must delete the task from the support tablet. You can see which tasks you can alter in the second screenshot; we can edit these entries by clicking on them. We can also see that we can also create additional tasks here, separate from the main AOs.
-***
+
 # STARTING AUTOMATIC TASK GENERATION
 The steps for starting automatic task generation are outlined below.
 1.	Under self-interactions  ALiVE > C2ISTAR > Tasks
@@ -67,7 +67,7 @@ Upon competing these steps, ALiVE will START task generation. It will not stop a
 As discussed previously, ALiVE writes to a file. If you delete a unit that has been profiled, you are not removing the unit from the previously mentioned file, you're simply removing it from the virtual space. When ALiVE wants to spawn units near players, it references this file (this is how we have populated towns without spawning anything when the mission loads). When the unit you deleted is near a player and ALiVE calls it to be spawned, ALiVE will spawn the unit you deleted alongside everything else that wasn't deleted. 
 The only way to delete units that ALiVE has created, similarly to how you would previous iterations of the server, is to also remove them from the file. We do this by setting the health of the unit in question to zero and move them to the middle of the ocean, where ALiVE will detect its state, and remove it upon next garbage collection cycle. For Zeus spawned units, unless you manually profile the units (which is extremely intentional), you DO NOT need to do this. However, if the units are profiled, this course of action MUST be followed.
  
-***
+
 # GAMEMASTER
 
 ##  DO’S AND DON'TS
