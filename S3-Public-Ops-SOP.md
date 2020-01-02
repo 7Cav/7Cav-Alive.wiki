@@ -17,10 +17,10 @@
 
 # FACTIONS
 Blufor:
-1.	B_CAVUnitedStatesAF
+1.	BLU_CAV_USAF_F
 United States Armed Forces
 Opfor:
-2.	O_CAVRussianAF
+2.	OPF_CAV_RAF_F
 Russian Armed Forces
 
 # INTRODUCTION
