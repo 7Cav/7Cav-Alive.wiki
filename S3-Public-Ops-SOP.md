@@ -17,11 +17,13 @@
 
 # FACTIONS
 Blufor:
-1.	BLU_CAV_USAF_F
 United States Armed Forces
+1.	BLU_CAV_USAF_F
+
 Opfor:
-2.	OPF_CAV_RAF_F
 Russian Armed Forces
+2.	OPF_CAV_RAF_F
+
 
 # INTRODUCTION
 When the mission loads, ALiVE does a few extremely useful things. The first thing ALiVE does for us, is it creates a file that it can continually write to. This is the same file that maintains the presence of what's referred to as profiled units. These profiled units are always present (more information below). After Alive is initialized, it will begin cycling between automatically generated tasks, which are pre-configured inside the” alive” folder in the mission directory. The first AO initializes when the mission is loaded. However, these AOs can be stopped at any time via the CSTIR tablet OR via the text commands, which will be added later. The AOs are drawn from a list that exists inside the mission directory. We can alter this list at our discretion. We can also generate new tasks, if players get bored. These tasks can be created at any time, by anyone who has a CSTIR interface, which has been tied to the Command Support Tablet.
