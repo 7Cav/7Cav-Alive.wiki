@@ -16,12 +16,13 @@
 * Operational Advance: Refers to when a faction (usually Blufor, but can also be opposing factions) pushes the frontline in a given direction. Is not related to generated tasks.
 
 # FACTIONS
-Blufor:
 United States Armed Forces
+
 1.	BLU_CAV_USAF_F
 
-Opfor:
+
 Russian Armed Forces
+
 2.	OPF_CAV_RAF_F
 
 
