@@ -2,7 +2,7 @@
 The development Cycle for the Arma 3 Development Team is straight forward and easy to understand. The process outlined in this section is consistent across every platform, including training missions and the public server.
 
 ## Step 1 | Identify which map we wish to develop upon.
-The first step to developing a mission is selecting a mission. To do this, we need to carefully consider which makes are appropriate. For starters, here are some questions to answer before we begin developing a map:
+The first step to developing a mission is selecting a map that we want to actually work on. To do this, we need to carefully consider which makes are appropriate. For starters, here are some questions to answer before we begin developing a map:
 1.	Is the map in our modpack/is it a map that is supported by the Cav?
 2.	Is the map profiled? (more on that later)
 3.	Is it a map that people want to see added?
