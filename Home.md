@@ -9,19 +9,19 @@ This is the main landing page for the TAC2 wiki. Please see the following links 
 
 ## Players
 
-FAQ
+[FAQ](https://github.com/7Cav/7Cav-Alive/wiki/Player-FAQ)
 
-ALiVE
+[ALiVE](https://github.com/7Cav/7Cav-Alive/wiki/ALiVE)
 
-COIN
+[COIN](https://github.com/7Cav/7Cav-Alive/wiki/COIN)
 
-How to Play
+[How to Play](https://github.com/7Cav/7Cav-Alive/wiki/How-to-play)
 
 ## Personnel
 
-FAQ
+[FAQ](https://github.com/7Cav/7Cav-Alive/wiki/Personnel-FAQ)
 
-How to Zeus
+[Zeus & ALiVE](https://github.com/7Cav/7Cav-Alive/wiki/Zeus-&-ALiVE)
 
 [S3 Public SOP](https://github.com/7Cav/7Cav-Alive/wiki/S3-Public-Ops-SOP)
 
