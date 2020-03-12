@@ -1,5 +1,19 @@
-Welcome to the Wiki! Not every repo is going to have this, because I'm not making several (I'm not wasting time copying and pasting)
+<p align="center">
+    <img src="https://7cav.us/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FS5D8WuM.png&hash=a05014e6b7eae1a1ca80fb6b31f65dbd" width="720">
+</p>
 
-Enjoy!
+# Tactical Realism 2 (TAC2) Wiki Landing Page
+---
 
-~Citarelli
+This is the main landing page for the TAC2 wiki. Please see the following links for Players or Personnel
+
+## Players
+FAQ
+ALiVE
+COIN
+How to Play
+
+## Personnel
+FAQ
+How to Zeus
+
