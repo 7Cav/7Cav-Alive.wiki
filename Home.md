@@ -8,12 +8,18 @@
 This is the main landing page for the TAC2 wiki. Please see the following links for Players or Personnel
 
 ## Players
+
 FAQ
+
 ALiVE
+
 COIN
+
 How to Play
 
 ## Personnel
+
 FAQ
+
 How to Zeus
 
