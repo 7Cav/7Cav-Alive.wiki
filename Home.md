@@ -23,6 +23,6 @@ FAQ
 
 How to Zeus
 
-S3 Public SOP
+[S3 Public SOP](https://github.com/7Cav/7Cav-Alive/wiki/S3-Public-Ops-SOP)
 
-S3 Development SOP
+[S3 Development SOP](https://github.com/7Cav/7Cav-Alive/wiki/Standard-Operating-Procedures)
