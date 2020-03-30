@@ -5,4 +5,6 @@
 # Tactical Realism 2 (TAC2) Wiki Landing Page
 ---
 
-This is the main landing page for the TAC2 wiki. Please see the following links for Players or Personnel
+This is the main landing page for the TAC2 wiki. 
+
+Please use the links to the right to navigate this wiki ------>
