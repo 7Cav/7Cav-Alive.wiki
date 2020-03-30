@@ -1,4 +1,7 @@
-## Ready to Deploy
+## Released
+1. Altis
+2. Tanoa
+3. Takistan
 
 ## Currently In Final Iterative Testing
 1. Chernarus
