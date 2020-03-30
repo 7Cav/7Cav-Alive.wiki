@@ -13,7 +13,7 @@
 
 
 ### Mission Developers
-[Development Cycle](https://github.com/7Cav/7Cav-Alive/wiki/Standard-Operating-Procedures)
+[Development Cycle](https://github.com/7Cav/7Cav-Alive/wiki/Mission-Development-Cycle)
 
 [Mission Development SOP](https://github.com/7Cav/7Cav-Alive/wiki/Mission-Development-SOP)
 
