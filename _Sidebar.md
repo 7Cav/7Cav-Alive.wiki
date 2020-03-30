@@ -1,5 +1,7 @@
 ### Players
 
+[Quick-Start-Guide](https://github.com/7Cav/7Cav-Alive/wiki/Quick-Start-Guide)
+
 [How-to-Play](https://github.com/7Cav/7Cav-Alive/wiki/How-to-play)
 
 [FAQ](https://github.com/7Cav/7Cav-Alive/wiki/Player-FAQ)
