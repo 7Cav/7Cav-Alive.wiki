@@ -5,10 +5,12 @@ Steps
 3. Inside the "Condition" box, copy and paste the following line: ```{if (side _x == OPFOR) then {_x setPos [0,0,0];_x setdamage 1} } foreach thislist;```
 4. Refer to the following image for the rest of the information: https://gyazo.com/79982072dac870f606d8135cc4b9dbbc
 
+
 ## Infinite Ammo
 Steps
 1. Double click on the unit/object.
 2. Inside the "Init" box, copy and paste the following line: ```this addEventHandler ["Fired",{(_this select 0) setVehicleAmmo 1}];```
+
 
 ## Add A Weapon to any vehicle in Arma 3
 
@@ -19,6 +21,7 @@ https://community.bistudio.com/wiki/addWeaponTurret
 Steps
 1. Double click on the unit/object.
 2. Inside the "Init" box, copy and paste the following line: ```this addEventHandler ["Fired",{(_this select 0) setVehicleAmmo 1}];```
+
 
 ## Give Gau 19s to Anything With Pylons
 
@@ -33,6 +36,7 @@ this setPylonLoadOut ["pylon1", "rhsusf_mag_gau19_melb_right", true];
 this setPylonLoadOut ["pylon2", "rhsusf_mag_gau19_melb_left", true];
 ```
 
+
 ## Slots
 How to make a slot:
 1. Double click on the unit/object.
@@ -45,6 +49,7 @@ How to Organize the slots:
 4. Your layers should look like the following: https://gyazo.com/68163cecacdd143382f36a59903bb63f
 5. Arma 3 automatically sorts layers in alphaNumerical order, so make sure you add the number in front, as displayed above.
 
+
 ## Display A Hint In Zeus
 https://community.bistudio.com/wiki/hint
 
@@ -54,6 +59,7 @@ Steps
 1. Press "ESC"
 2. Type the following line into the debug console: ```hint parseText "<t color='#f60303'>Test</t>";```
 4. This will display the following: https://gyazo.com/056c3630dc0363c4d2428d9104711063
+
 
 ## Vehicle Respawn Scripts
 **Steps**
@@ -74,6 +80,7 @@ For all IFVs:
 
 For all MBTs:
 ```null = [this] execVM "scripts\vehicle\init\Base_Saber.sqf";```
+
 
 ### Rotor Wing
 For all Rotor Wing transports:
