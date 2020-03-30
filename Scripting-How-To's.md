@@ -20,6 +20,15 @@ Steps
 1. Double click on the unit/object.
 2. Inside the "Init" box, copy and paste the following line: ```this addEventHandler ["Fired",{(_this select 0) setVehicleAmmo 1}];```
 
+## Give Gau 19s to Blackhawks
+
+<link for setPylonLoadout>
+
+Steps
+1. Placeholder
+2. Placeholder
+3. Placeholder
+
 ## Slots
 How to make a slot:
 1. Double click on the unit/object.
