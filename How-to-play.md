@@ -4,17 +4,25 @@
 ALiVE creates groups in 'Virtual Space'. These units are not spawned in until you are within
 1 Kilometer. When you are within 1 Kilometer of a profiled unit ALiVE will spawn that profiled unit onto the map.
 
+### What is a profiled unit?
+
+A profiled unit is a group of units (soldiers, vehicles, etc) that have their current loadout, health, ammo, vehicle usage etc stored. This means ALiVE is able to know in a mechanised group, you have 8 soldiers and an IFV. This is then 'profiled' (Put on profile, made note of) and logged on a local database, that group is then assigned a number (e###) which is unique for all groups.
+
 ## What Happens When A Unit/Group Is Spawned In
-When units are spawned onto the map, VCOM AI takes over AI calculations. VCOM AI allows for units inside AI groups to communicate with eachother. Nearby groups can communicate with eachother as well. So when ALiVE spawns a group, they might begin moving toward your direction. This isn't because they know where you are, it's because they were told about your position by another enemy AI group. Moreover, VCOM AI can steal vehicles and deploy crew served weapons. 
+When units are spawned onto the map they are given high level macro orders (Move to grid, go occupy x town, etc) from ALiVE. When in contact with players, VCOM AI takes over AI calculations. VCOM AI allows for units inside AI groups to communicate with eachother. Nearby groups can communicate with eachother as well. So when ALiVE spawns a group, they might begin moving toward your direction. This isn't because they know where you are, it's because they were told about your position by another enemy AI group. Moreover, VCOM AI can steal vehicles and deploy crew served weapons. 
 
 ## Grid Squares and Enemy Activity
-ALiVe will color individual grid squares. The darker the color, the more enemies are in that area. Simply put, these squares indicate areas of enemy activity. Whenever a group moves to another grid square, that grid square will also light up red.
+ALiVE will color individual grid squares. The darker the color, the more enemies are in that area. Simply put, these squares indicate areas of enemy activity. Whenever a group moves to another grid square, that grid square will also light up red.
 
 When BLUFOR move into a red grid square, the grid square will turn blue. When there are no OPFOR AI in that grid same grid square, it willturn green. If there are more OPFOR in that grid square than BLUFOR, it will turn purple. If there are more BLUFOR than OPFOR, it will turn a lighter shade of purple.
+
+It should be noted that players cannot rely on grid square colour alone to identify the amount or type of enemy present. Colours may also be very ambiguous, especially when friendly players have entered the zone.
 
 ## Persistence
 ALiVE has the possibility of maintaining persistence between server restarts. By default, the missions in standard rotation are not persistent. However, COIN and warfare wednesday variants of missions are persistent. This means that, if you take a town and setup a forward base, when the mission restarts, that town will remain cleared and the base  that was setup will remain there.
 
+
+------
 
 # Mission Objectives
 
