@@ -1,4 +1,4 @@
-# Introduction to ALiVE,
+# Introduction to ALiVE
 ## How ALiVE Spawns Units
 
 ALiVE creates groups in 'Virtual Space'. These units are not spawned in until you are within
