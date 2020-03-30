@@ -3,7 +3,7 @@
 2. Tanoa
 3. Takistan
 
-## Currently In Final Iterative Testing
+## In Testing
 1. Chernarus
 
 ## Currently In Development
