@@ -1,4 +1,3 @@
-# Missions
 ## Released
 1. Altis
 2. Tanoa
