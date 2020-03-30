@@ -7,4 +7,4 @@
 
 This is the main landing page for the TAC2 wiki. 
 
-Please use the links to the right to navigate this wiki --------------->
+Please use the links provided in order to navigate this wiki.
