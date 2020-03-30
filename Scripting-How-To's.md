@@ -22,12 +22,16 @@ Steps
 
 ## Give Gau 19s to Anything With Pylons
 
-<link for setPylonLoadout>
+https://community.bistudio.com/wiki/setPylonLoadout
 
 Steps
-1. Placeholder
-2. Placeholder
-3. Placeholder
+1. Place down a helicopter that you wanna make overpowered. 
+2. Double click on the helicopter that you wanna make overpowered.
+3. Inside the "init" box, paste the following:
+```
+this setPylonLoadOut ["pylon1", "rhsusf_mag_gau19_melb_right", true];
+this setPylonLoadOut ["pylon2", "rhsusf_mag_gau19_melb_left", true];
+```
 
 ## Slots
 How to make a slot:
