@@ -16,7 +16,7 @@ When BLUFOR move into a red grid square, the grid square will turn blue. When th
 ALiVE has the possibility of maintaining persistence between server restarts. By default, the missions in standard rotation are not persistent. However, COIN and warfare wednesday variants of missions are persistent. This means that, if you take a town and setup a forward base, when the mission restarts, that town will remain cleared and the base  that was setup will remain there.
 
 
-# Mission Objectives,
+# Mission Objectives
 
 ## Basic Mission Objectives
 1. Move to and clear enemy held towns and military compounds.
