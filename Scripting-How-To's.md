@@ -20,7 +20,7 @@ Steps
 1. Double click on the unit/object.
 2. Inside the "Init" box, copy and paste the following line: ```this addEventHandler ["Fired",{(_this select 0) setVehicleAmmo 1}];```
 
-## Give Gau 19s to Blackhawks
+## Give Gau 19s to Anything With Pylons
 
 <link for setPylonLoadout>
 
