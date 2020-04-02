@@ -11,6 +11,8 @@
 ### Mission Controllers
 [S3 Public Ops SOP](https://github.com/7Cav/7Cav-Alive/wiki/S3-Public-Ops-SOP)
 
+[ALiVE Commands and Settings](https://github.com/7Cav/7Cav-Alive/wiki/ALiVE-Commands-And-Settings-(A-Continual-WIP))
+
 ### Mission Developers
 [Development Cycle](https://github.com/7Cav/7Cav-Alive/wiki/Mission-Development-Cycle)
 
