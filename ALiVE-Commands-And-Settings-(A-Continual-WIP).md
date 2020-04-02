@@ -101,7 +101,9 @@ select 4: _priority (Integer);
  
 ``` 
 if (isServer) then {
-        {[_x,"addObjective", ["OPCOM_custom_1", [25657.2,22175.8,0.00129318], 100, "MIL", 200] ] call ALiVE_fnc_OPCOM; 
-} foreach OPCOM_INSTANCES
+    {
+        [_x, "addObjective", ["OPCOM_custom_1", [25657.2, 22175.8, 0.00129318], 100, "MIL", 200]] call ALiVE_fnc_OPCOM;
+    }
+    foreach OPCOM_INSTANCES
 };
 ```
