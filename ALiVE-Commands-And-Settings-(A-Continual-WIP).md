@@ -4,9 +4,9 @@ Military Logistics and the Player Resupply module both work from the Global Forc
 
 ```[ALIVE_globalForcePool,"BLU_F",20] call ALIVE_fnc_hashSet;```
 
-## Pausing Modules
+## Pausing ALiVE
 
-Use the following code on the server to pause and un pause modules completely. Pausing sys_profile will stop all simulation of profiles, and prevent spawning / despawning. Pausing OPCOM will stop OPCOM from issuing orders and running battlefield analysis. Pausing civ_population will stop all civilian AI commands and prevent spawning / despawning. 
+Use the following code on the server to pause and un pause modules completely. Pausing `"ALIVE_SYS_PROFILE"` will stop all simulation of profiles, and prevent spawning / despawning. Pausing OPCOM will stop OPCOM from issuing orders and running battlefield analysis. Pausing civ_population will stop all civilian AI commands and prevent spawning / despawning. 
 
 ```
 ["Module_1","Module_2"] call ALiVE_fnc_pauseModule;
