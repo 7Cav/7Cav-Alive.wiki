@@ -1,8 +1,7 @@
-## Adjust Logistics Force Pool (Currently Disabled)
+# ALiVE Scripted Functionalities
 
-Military Logistics and the Player Resupply module both work from the Global Force Pool to establish the allowed reinforcement levels for a faction. You can adjust this value on the fly in your own missions to add or remove from the global force pool. If running on a dedicated server, this must be performed on the server side only. 
-
-```[ALIVE_globalForcePool,"BLU_F",20] call ALIVE_fnc_hashSet;```
+Functionalities taken from the corresponding wiki pages. Using the Extended Debug Console, input these scripts and modify them as necessary to have the listed affects.
+`http://alivemod.com/wiki/index.php/Script_Snippets`
 
 ## Pausing ALiVE
 
@@ -13,6 +12,12 @@ Use the following code on the server to pause and un pause modules completely. P
  
 ["Module_1","Module_2"] call ALiVE_fnc_unPauseModule;
 ```
+
+## Adjust Logistics Force Pool (Currently Disabled)
+
+Military Logistics and the Player Resupply module both work from the Global Force Pool to establish the allowed reinforcement levels for a faction. You can adjust this value on the fly in your own missions to add or remove from the global force pool. If running on a dedicated server, this must be performed on the server side only. 
+
+```[ALIVE_globalForcePool,"BLU_F",20] call ALIVE_fnc_hashSet;```
 
 ## Adjust Force Size After ALiVE is Initialized
 
@@ -40,3 +45,42 @@ Specify side and number of each group/profile type. Fire the code via script, tr
     };
 } forEach OPCOM_INSTANCES;
 ```
+
+
+## Adding CAS units post-init
+
+_type : The type of combat support, can be "CAS","TRANSPORT","ARTILLERY"
+
+_settings: Array of settings
+
+0: Position of vehicle
+
+1: Direction of vehicle
+
+2: Classname of vehicle
+
+3: Callsign of vehicle (string)
+
+4: Code to be ran on vehicle spawn
+
+5: Height of vehicle
+
+```
+[_type,_settings] call ALiVE_fnc_CombatSupportAdd;
+
+["CAS OR TRANSPORT",[SPAWN POS],Direction, "CLASS","CALLSIGN","CODE","HEIGHT"]] Call ALiVE_fnc_combatSupportAdd;
+
+["TRANSPORT",[[1849.21,5805.27,0],60,"B_Heli_Transport_01_camo_F","VICTOR 1","",""]] Call ALiVE_fnc_combatSupportAdd;
+```
+
+## Removing CAS units post-init
+
+```
+[_side,_type,_callsign] call ALiVE_fnc_combatSupportRemove;
+
+["WEST","CAS","EAGLE ONE"] call ALiVE_fnc_combatSupportRemove;
+ 
+["WEST","TRANSPORT","VICTOR 1"] Call ALiVE_fnc_combatSupportRemove;
+```
+
+
