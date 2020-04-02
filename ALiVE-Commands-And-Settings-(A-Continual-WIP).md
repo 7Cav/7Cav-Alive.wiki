@@ -1,6 +1,7 @@
 # ALiVE Scripted Functionalities
 
 Functionalities taken from the corresponding wiki pages. Using the Extended Debug Console, input these scripts and modify them as necessary to have the listed affects.
+
 `http://alivemod.com/wiki/index.php/Script_Snippets`
 
 ## Pausing ALiVE
