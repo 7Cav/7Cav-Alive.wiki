@@ -90,8 +90,6 @@ _settings: Array of settings
 ## Add a Custom OPCOM Objective
 
 This will register a position as an objective to all OPCOMs in the current mission.
-
-Parameters:
  
 1. _id (String);
 2. _position (Array);
