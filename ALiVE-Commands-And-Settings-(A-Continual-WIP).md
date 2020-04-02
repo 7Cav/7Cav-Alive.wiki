@@ -108,11 +108,11 @@ if (isServer) then {
 
 ## Jump To The Action!
 
-ALiVE_fnc_JoinNearestGroup will select the most important objective that is currently being attacked/defended by your forces and join you to an AI group that is on an assault or defend mission. This will send you directly into the action! Execute the function locally on any player client. Possible params are "attacking" or "defending".
+`ALiVE_fnc_JoinNearestGrou`p will select the most important objective that is currently being attacked/defended by your forces and join you to an AI group that is on an assault or defend mission. This will send you directly into the action! Execute the function locally on any player client. Possible params are "attacking" or "defending".
 ```
 [player,"attacking"] call ALiVE_fnc_OPCOMjoinNearestGroup
 ```
-ALiVE_fnc_OPCOMJoinObjective will display all objectives that are currently being attacked/defended, lets you select the objective of choice and HALO drops your group to an AI group that is currently ordered to assault/defend this objective! Execute the function locally on any player client. Possible params are "attacking" or "defending".
+`ALiVE_fnc_OPCOMJoinObjective` will display all objectives that are currently being attacked/defended, lets you select the objective of choice and HALO drops your group to an AI group that is currently ordered to assault/defend this objective! Execute the function locally on any player client. Possible params are "attacking" or "defending".
 ```
 [player,"attacking"] call ALiVE_fnc_OPCOMjoinObjective
 ```
