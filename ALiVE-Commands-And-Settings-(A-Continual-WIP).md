@@ -93,11 +93,11 @@ This will register a position as an objective to all OPCOMs in the current missi
 
 Parameters:
  
-select 0: _id (String);
-select 1: _position (Array);
-select 2: _size (Integer);
-select 3: _type (String of "MIL" or "CIV");
-select 4: _priority (Integer);
+1. _id (String);
+2. _position (Array);
+3. _size (Integer);
+4. _type (String of "MIL" or "CIV");
+5. _priority (Integer);
  
 ``` 
 if (isServer) then {
