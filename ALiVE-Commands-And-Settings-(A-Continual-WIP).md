@@ -87,5 +87,21 @@ _settings: Array of settings
  
 ["WEST","TRANSPORT","VICTOR 1"] Call ALiVE_fnc_combatSupportRemove;
 ```
+## Add a Custom OPCOM Objective
 
+This will register a position as an objective to all OPCOMs in the current mission.
 
+Parameters:
+ 
+select 0: _id (String);
+select 1: _position (Array);
+select 2: _size (Integer);
+select 3: _type (String of "MIL" or "CIV");
+select 4: _priority (Integer);
+ 
+``` 
+if (isServer) then {
+        {[_x,"addObjective", ["OPCOM_custom_1", [25657.2,22175.8,0.00129318], 100, "MIL", 200] ] call ALiVE_fnc_OPCOM; 
+} foreach OPCOM_INSTANCES
+};
+```
