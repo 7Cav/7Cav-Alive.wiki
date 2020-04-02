@@ -120,3 +120,10 @@ Example: put in the Init field of a unit or object in editor
 ```
 this addAction ["Select Assault Mission",{[_this select 1,"attacking"] call ALiVE_fnc_OPCOMJoinObjective},[],1,false,true,"","true"];
 ```
+
+## Add Custom Roadblock to Civ placement
+
+Define your custom roadblocks at init on the server:
+```
+ALIVE_compositions_roadblocks = ["YOUR_ROADBLOCK_CLASS1","YOUR_ROADBLOCK_CLASS2",etc];
+```
