@@ -108,7 +108,7 @@ if (isServer) then {
 
 ## Jump To The Action!
 
-`ALiVE_fnc_JoinNearestGrou`p will select the most important objective that is currently being attacked/defended by your forces and join you to an AI group that is on an assault or defend mission. This will send you directly into the action! Execute the function locally on any player client. Possible params are "attacking" or "defending".
+`ALiVE_fnc_JoinNearestGroup` will select the most important objective that is currently being attacked/defended by your forces and join you to an AI group that is on an assault or defend mission. This will send you directly into the action! Execute the function locally on any player client. Possible params are "attacking" or "defending".
 ```
 [player,"attacking"] call ALiVE_fnc_OPCOMjoinNearestGroup
 ```
