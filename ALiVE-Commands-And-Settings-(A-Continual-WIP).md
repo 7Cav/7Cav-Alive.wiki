@@ -127,3 +127,9 @@ Define your custom roadblocks at init on the server:
 ```
 ALIVE_compositions_roadblocks = ["YOUR_ROADBLOCK_CLASS1","YOUR_ROADBLOCK_CLASS2",etc];
 ```
+## Disable VCOM_AI
+
+Globally disable VCOM_AI for units including Combat Support and Logistics
+```
+(group this) setVariable ["Vcm_Disable",true];
+```
