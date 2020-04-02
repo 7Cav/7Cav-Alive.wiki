@@ -8,10 +8,14 @@ Functionalities taken from the corresponding wiki pages. Using the Extended Debu
 
 Use the following code on the server to pause and un pause modules completely. Pausing `"ALIVE_SYS_PROFILE"` will stop all simulation of profiles, and prevent spawning / despawning. Pausing OPCOM will stop OPCOM from issuing orders and running battlefield analysis. Pausing civ_population will stop all civilian AI commands and prevent spawning / despawning. 
 
+1. opf_comm_sp_air
+2. gren_comm_sp_air
+3. opf_comm_sp_specop
+
 ```
-["Module_1","Module_2"] call ALiVE_fnc_pauseModule;
+["opf_comm_sp_air","gren_comm_sp_air"] call ALiVE_fnc_pauseModule;
  
-["Module_1","Module_2"] call ALiVE_fnc_unPauseModule;
+["opf_comm_sp_air","gren_comm_sp_air"] call ALiVE_fnc_unPauseModule;
 ```
 
 ## Adjust Logistics Force Pool (Currently Disabled)
