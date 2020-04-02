@@ -13,3 +13,30 @@ Use the following code on the server to pause and un pause modules completely. P
  
 ["Module_1","Module_2"] call ALiVE_fnc_unPauseModule;
 ```
+
+## Adjust Force Size After ALiVE is Initialized
+
+Specify side and number of each group/profile type. Fire the code via script, trigger etc and the OPCOM will now have force cap set to those values and bring in "replacements" to get up to strength. 
+
+```
+{
+    private _side = [_x, "side", ""] call ALIVE_fnc_hashGet;
+ 
+    if (_side == "WEST") then {
+        [
+            _x,
+            "startForceStrength",
+            [
+                0, // Infantry
+                0, // Motorized
+                0, // Mechanized
+                0, // Armored
+                0, // Artillery
+                0, // AAA
+                0, // Air
+                0  // Sea
+            ]
+        ] call ALIVE_fnc_hashSet;
+    };
+} forEach OPCOM_INSTANCES;
+```
