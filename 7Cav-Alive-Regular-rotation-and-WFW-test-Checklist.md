@@ -1,5 +1,30 @@
-## Full Test Checklist
+```Full Test Checklist
 
+Pre-test checklist (In the editor)
+1. Multiplayer Attributes check
+ 1a Type
+  a Game Type: Cooperative Mission
+  b Min Players: 1
+  c Max Players: 80
+ 1b Lobby
+  a Summary: Blank
+  b Enable AI: Unchecked
+  c Auto Assign Slots: Unchecked
+ 1c Respawn
+   a Respawn: Respawn on Custom Position
+   b Rulesets: Only 'Select respawn position' checked
+   c Respawn Delay: 00:00:05
+   d Vehicle respawn Delay: 00:00:00
+   e Show scoreboard: Checked
+   f Allow Manual Respawn: Checked
+   g Allow AI Score: Unchecked
+ 1d Tasks
+  a Shared objectives: Enabled with task propagation
+ 1e Revive
+   a Revive Mode: Disabled
+   b Skip remaining settings
+
+Main Test Checklist
 1. Admin login works correctly
 2. Vehicles spawn correctly
 3. ALiVE Initializes correctly
@@ -15,10 +40,3 @@
 10. ALiVE AI are not spawning inside the main base
 11. ALiVE AI are automatically removed upon entering the main base
 12. All vehicles are respawning correctly after being destroyed
-
-
-## Local Testing
-First in order to ensure that the game does not crash upon loading the mission, you must comment out a line in two script files.
-* In initServer.sqf comment out `#include "\serverscripts\zeusserverscripts\secretKey.sqf"`
-* In scripts\server\curator.sqf comment out `#include "\serverscripts\zeusserverscripts\tac2_zeus_guids.sqf"`
-You are now ready to test the mission. Make sure you do NOT commit these changes to your local branch.
