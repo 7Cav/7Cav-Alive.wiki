@@ -17,8 +17,12 @@ If the map we choose isn’t supported by ALiVE, we need to profile the map whic
 ## Step 4 | Scripting and Feature Addition
 After ALiVE is configured, we need to add the scripts and functions that add that fine 7th Cav polish that players have come to expect and appreciate. This may take a considerable amount of time depending on the base layout and ALiVE profile (are we versing insurgents or a conventional military?).
 
-## Step 5 | Final play testing
+## Step 5 | Testing
 When the scripts are added and ALiVE is configured, we may now begin play testing on the DEV server. During these play tests, we are looking for enemy force concentration, AI difficulty, AI responsiveness, and the amount of AI that spawns. We are also testing various features, such as the Loyalty Points System, Vehicle Permissions, and base cleanup. In this step, we perform last minute adjustments, such as fixing minor scripting errors or adjusting for mod updates. 
+
+The individual testing flow should be as follows. First changes are made on your local machine, then said changes are tested on your local machine, then if fixes are required they are made and tested again until things are working as you want them to. Only once your changes are in a final state, should you then upload them to dev branch on the github. Once enough changes for a release are collected, they are tested all at once in a multiplayer environment on the dev2 server before finally being sent up to S6 for a release.
+
+Local changes<------>Local testing---(Final)--->Dev Branch------>Final Testing(dev2)------>Release
 
 ## Step 6 | Release
 After testing and alterations are made where needed, the mission is uploaded for public testing.
